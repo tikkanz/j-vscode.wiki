@@ -12,7 +12,7 @@ Welcome to the j-vscode wiki!
 * In a terminal, in the local Git repository: `vsce publish`
 
 ## Replacing Personal Access Token
-Personal Access Tokens (PAT) will expire after a year (at the longest). At that point a new PAT is required.
+Personal Access Tokens (PAT) are required by `vsce` in order to publish extensions. PATs will expire after a year (at the longest). At that point a new PAT is required.
 ### Get new PAT
  * Login to Azure Dev Ops [organisation home page](https://dev.azure.com/tikkanz) for `tikkanz` and create a new PAT as detailed [here](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#get-a-personal-access-token)
 ### Update PAT locally
