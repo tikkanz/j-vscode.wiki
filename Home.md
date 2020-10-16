@@ -1,4 +1,4 @@
-Welcome to the j-vscode wiki!
+# Reminder of development processes
 
 ## Updating language syntax file
 * Make changes to `syntaxes/j.tmLanguage.yaml`
