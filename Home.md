@@ -4,6 +4,7 @@
 * Make changes to `syntaxes/j.tmLanguage.yaml`
 * Use the Command Palette command `Convert to JSON-tmLanguage File` from the [TextMate Languages extension](https://github.com/Togusa09/vscode-tmlanguage/) to convert to a `.json` file and replace `syntaxes/j.tmLanguage.json`
 * Use the Command Palette command `Convert to tmLanguage File` from the [TextMate Languages extension](https://github.com/Togusa09/vscode-tmlanguage/) to convert to a PLIST file and replace the `J.tmLanguage` file in the [tikkanz/JSyntax GitHub repository](https://github.com/tikkanz/JSyntax)
+* [Validate the XML](https://www.truugo.com/xml_validator/) in the PLIST file.
 
 
 ## Publishing a new release
