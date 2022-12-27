@@ -11,6 +11,7 @@
 
 ## Publishing a new release
 * Update `CHANGELOG.md` and `package.json` with the details of the new version number and changes.
+* run `npm i` in terminal to update version in `package-lock.json`.
 * Commit to changes to git repository, tag with version number and push to GitHub remote
 * In a terminal, in the local Git repository: `vsce publish`
 
