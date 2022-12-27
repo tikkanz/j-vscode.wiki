@@ -3,7 +3,7 @@
 ## Updating language syntax file
 * Make changes to `syntaxes/j.tmLanguage.yaml`
 * Test regex using [online regex tester](https://regex101.com)
-* Use the Command Palette command `Convert to JSON-tmLanguage File` from the [TextMate Languages extension](https://github.com/Togusa09/vscode-tmlanguage/) to convert to a `.json` file and replace `syntaxes/j.tmLanguage.json`
+* Use the Command Palette command `Convert to JSON-tmLanguage File` from the [TextMate Languages extension](https://github.com/pedro-w/vscode-tmlanguage/) to convert to a `.json` file and replace `syntaxes/j.tmLanguage.json`
 * Use the Command Palette command `Convert to tmLanguage File` from the [TextMate Languages extension](https://github.com/Togusa09/vscode-tmlanguage/) to convert to a PLIST file and replace the `J.tmLanguage` file in the [tikkanz/JSyntax GitHub repository](https://github.com/tikkanz/JSyntax)
 * [Validate the XML](https://www.truugo.com/xml_validator/) in the PLIST file.
 * **NOTE** that the TextMate Languages extension can cause [a bunch of JSON parsing errors](https://github.com/Togusa09/vscode-tmlanguage/issues/24) so I've disabled it. It will need to be re-enabled to use conversion functions.
